@@ -124,10 +124,10 @@ The dashboard provides interactive filtering options for:
 
 ## 📁 Project Files
 
-- `Task_1-Dashboard.pbix` — Interactive Power BI dashboard
-- `dashboard_preview.png` — Dashboard preview
-- `README.md` — Project documentation
-
+- `Task1_Sales_Dashboard-checkpoint.ipynb` — Python notebook containing the sales data analysis and exploratory analysis.
+- `Task_1-Dashboard.pbix` — Interactive Power BI sales dashboard.
+- `dashboard_preview.png` — Dashboard preview image.
+- `README.md` — Project documentation.
 ---
 
 ## 📚 Skills Demonstrated
